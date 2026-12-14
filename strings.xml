@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_desc">Shows a floating bubble. Tapping it takes a screenshot of the chess board and suggests the best move.</string>
+</resources>
